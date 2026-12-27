@@ -1,4 +1,4 @@
-# Developer portfolio — Abdulmaliq Kuyoro
+# Developer portfolio — Bhigfhavee
 
 Responsive engineering portfolio containing source links, project evidence, project scope and professional contact details. Static HTML/CSS/JavaScript; no dependencies, secrets, analytics or backend services.
 
